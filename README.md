@@ -4,6 +4,12 @@ A zero-dependency, single-file HTML keyboard game for babies (14mo+). Every keyp
 
 Double-click `index.html` and your baby can start smashing the keyboard.
 
+| | |
+|:-:|:-:|
+| ![Preview 1](preview-1.png) | ![Preview 2](preview-2.png) |
+
+> [中文版](README.zh.md) · Licensed under [MIT](LICENSE)
+
 ## Features
 
 ### Audio
@@ -52,6 +58,55 @@ Double-click `index.html` and your baby can start smashing the keyboard.
 | File size | ~24KB single HTML file |
 | Compatibility | Chrome, Edge, Firefox, Safari |
 
-## License
+## Preview
 
-MIT
+```
+Key press → 🐱🌸🌟 + 💥 particles + 🎵 sound
+
+   ⭐ ← star shape (scale-up + float)
+  💥 ← burst particles (5-18 dots)
+  🎵 ← row-specific instrument (bell/flute/piano/cello)
+
+Space bar → 🎆 full-screen fireworks + C-E-G chord
+
+Combo (5× in 2s) → 😍 giant emoji + screen flash
+
+Mouse move → ☄️ comet trail (★◆● shapes, head→tail fade)
+
+Idle 10s → 👶 center emoji + floating light dots
+```
+
+### Visual Gallery
+
+**1. Key Colors** — Each of the 26 letter keys has a unique HSL color, evenly spread across the rainbow:
+
+```
+A=🟠 B=🟡 C=🟢 D=🔵 E=🟣 F=🔴 G=🟠 H=🟡 ...
+```
+
+**2. Emoji Gallery** — Each keypress randomly picks from 70+ emoji:
+
+| Category | Examples |
+|----------|---------|
+| Animals | 🐶🐱🐼🐨🦊🐰🐹🐯🦁🐮🐷🐵🐔🐧🐦🦄🐢🐠🐡🐳🐙🐌🦋🐝🐛 |
+| Fruits | 🍎🍊🍋🍇🍑🍉🍌🍓🍒🥝🍍🥭🍈 |
+| Plants | 🌸🌻🌺🌷🌹🌼🌵🌲🌳🌱☘️🍀🌽🥕🍄 |
+| Faces & Fun | 😀😍😋🥳🤩😺🌟⭐🌈🎈🎉🎊💖💛💚💙 |
+
+**3. Geometry Shapes** — Other half of the time, geometric shapes with 3D effects:
+
+- **Circle** → 3D sphere with radial gradient highlight + shadow
+- **Star** → 10-point clip-path star shape
+- **Diamond** → rotated square (♦)
+- **Blob** → organic blob (asymmetric border-radius)
+- **Ring** → donut shape (circle with transparent center)
+
+**4. Canvas Comet Trail** — Mouse cursor leaves a comet-like trail:
+
+```
+→ ● → ★ → ◆ → ● → ★ → ◆   (head = largest, tail = faintest)
+```
+
+**5. Space Firework** — 3 concentric particle rings expanding from screen center with a white flash.
+
+## Technical
